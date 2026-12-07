@@ -8,6 +8,10 @@ Portfolio site of Victor Abiodun: online stores and websites, UI and UX design, 
 - **Eko Riders** — delivery platform (client project, demo on sample data)
 - **Gist Bird** — social media app, in development
 - **CGPA Target Planner** — web app for university students
+- **Super Dodo** — plantain space arcade game (HTML5 Canvas / PWA)
+- **NIN3** — mobile-first pregnancy companion web app with Pictures and Words layouts
+- **UNNAMED** — limited-edition streetwear storefront and lookbook
+- **Port Scanner** — multithreaded TCP port scanner in pure Python
 - **Apparel designs** — Street Swag, Highway Piece, Cuffs
 
 ## Features
